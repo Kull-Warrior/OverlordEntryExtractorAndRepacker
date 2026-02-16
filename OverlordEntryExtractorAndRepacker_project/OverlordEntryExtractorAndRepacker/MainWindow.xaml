@@ -1,0 +1,46 @@
+﻿<Window x:Class="OverlordEntryExtractorAndRepacker.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:OverlordEntryExtractorAndRepacker"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="350" Width="800">
+    <Grid>
+        <GroupBox x:Name="groupBox" HorizontalAlignment="Center" Height="148" Header="Extraction" Margin="0,10,0,0" VerticalAlignment="Top" Width="780">
+            <StackPanel Orientation="Vertical">
+                <Label Content="File Path:" />
+                <DockPanel LastChildFill="True" Margin="0,0,0,10">
+                    <Button Content="Browse..."
+                            Click="Browse_File_Click"
+                            DockPanel.Dock="Right"
+                            Padding="5,2" Margin="5,0,0,0"/>
+                    <TextBox x:Name="resourceFilePath" VerticalContentAlignment="Center" />
+                </DockPanel>
+
+                <Button Content="Extract RPK file and save reference table entries"
+                        Click="Extract_Click"
+                        Height="30"
+                        FontWeight="Bold"/>
+            </StackPanel>
+        </GroupBox>
+        <GroupBox x:Name="groupBox_Kopieren" HorizontalAlignment="Center" Height="148" Header="Repacking" Margin="0,163,0,0" VerticalAlignment="Top" Width="780">
+            <StackPanel Orientation="Vertical">
+                <Label Content="Directory Path:" />
+                <DockPanel LastChildFill="True" Margin="0,0,0,10">
+                    <Button Content="Browse..."
+                            Click="Browse_Directory_Click"
+                            DockPanel.Dock="Right"
+                            Padding="5,2" Margin="5,0,0,0"/>
+                    <TextBox x:Name="resourceDirectoryPath" VerticalContentAlignment="Center" />
+                </DockPanel>
+
+                <Button Content="Load reference table entries and repack RPK file"
+                        Click="Repack_Click"
+                        Height="30"
+                        FontWeight="Bold"/>
+            </StackPanel>
+        </GroupBox>
+
+    </Grid>
+</Window>
